@@ -1,0 +1,127 @@
+/* Common Styling for Login and Registration Pages */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #667eea, #764ba2);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: Arial, sans-serif;
+  padding: 20px;
+}
+
+/* Main Form Card */
+
+.form-card {
+  background-color: white;
+  width: 100%;
+  max-width: 415px;
+  padding: 30px 34px;
+  border-radius: 15px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+}
+
+/* Registration Card */
+
+.register-card {
+  max-width: 375px;
+  padding: 25px 30px;
+}
+
+/* Heading */
+
+.form-card h2 {
+  text-align: center;
+  font-size: 25px;
+  font-weight: bold;
+  color: #333;
+  margin-bottom: 5px;
+}
+
+.subtitle {
+  text-align: center;
+  color: #777;
+  font-size: 14px;
+  margin-bottom: 25px;
+}
+
+/* Form Labels */
+
+.form-label {
+  font-weight: bold;
+  font-size: 14px;
+  color: #444;
+  margin-bottom: 6px;
+}
+
+/* Input Fields */
+
+.form-control {
+  height: 43px;
+  border-radius: 7px;
+  font-size: 14px;
+  padding: 10px 12px;
+  margin-bottom: 13px;
+}
+
+.form-control:focus {
+  border-color: #667eea;
+  box-shadow: 0 0 5px rgba(102, 126, 234, 0.4);
+}
+
+/* Buttons */
+
+.custom-btn {
+  width: 100%;
+  height: 40px;
+  background-color: #667eea;
+  color: white;
+  border: none;
+  border-radius: 7px;
+  font-weight: bold;
+  margin-top: 5px;
+  transition: 0.3s;
+}
+
+.custom-btn:hover {
+  background-color: #5368d5;
+  color: white;
+}
+
+/* Bottom Links */
+
+.bottom-text {
+  text-align: center;
+  margin-top: 18px;
+  margin-bottom: 0;
+  font-size: 14px;
+  color: #555;
+}
+
+.bottom-text a {
+  color: #667eea;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.bottom-text a:hover {
+  text-decoration: underline;
+}
+
+/* Mobile Responsive Design */
+
+@media (max-width: 480px) {
+  .form-card {
+    padding: 25px 20px;
+  }
+
+  .form-card h2 {
+    font-size: 23px;
+  }
+}
