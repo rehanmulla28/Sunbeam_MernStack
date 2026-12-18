@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Admission | Sunbeam</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header>
+      <div class="logo">
+        <span class="logo-icon">S</span>
+        <div>
+          <h2>Sunbeam Institute</h2>
+          <small>Information Technology</small>
+        </div>
+      </div>
+
+      <nav>
+        <a href="index.html">Home</a>
+        <a href="about.html">About Us</a>
+        <a href="courses.html">Courses</a>
+        <a href="admission.html">Admission</a>
+        <a href="contact.html">Contact</a>
+        <a href="login.html" class="login-link">Login</a>
+      </nav>
+    </header>
+
+    <section class="page-banner">
+      <h1>Admission Enquiry</h1>
+      <p>Start your professional IT journey with Sunbeam</p>
+    </section>
+
+    <section class="section light-bg">
+      <div class="form-container">
+        <h2>Admission Form</h2>
+
+        <form action="#" method="post">
+          <label>Full Name</label>
+          <input
+            type="text"
+            name="name"
+            placeholder="Enter your full name"
+            required
+          />
+
+          <label>Email Address</label>
+          <input
+            type="email"
+            name="email"
+            placeholder="Enter your email"
+            required
+          />
+
+          <label>Phone Number</label>
+          <input
+            type="tel"
+            name="phone"
+            placeholder="Enter 10 digit phone number"
+            pattern="[0-9]{10}"
+            maxlength="10"
+            required
+          />
+
+          <label>Select Course</label>
+          <select name="course" required>
+            <option value="">-- Select Course --</option>
+            <option>Advanced Computing</option>
+            <option>Mobile Computing</option>
+            <option>Embedded Systems</option>
+            <option>Big Data Analytics</option>
+            <option>Artificial Intelligence</option>
+            <option>IT Infrastructure and Security</option>
+          </select>
+
+          <label>Qualification</label>
+          <input
+            type="text"
+            name="qualification"
+            placeholder="Enter your qualification"
+            required
+          />
+
+          <label>Address</label>
+          <textarea
+            name="address"
+            placeholder="Enter your address"
+            rows="4"
+            required
+          ></textarea>
+
+          <button type="submit">Submit Application</button>
+        </form>
+      </div>
+    </section>
+
+    <footer>
+      <h3>Sunbeam Institute</h3>
+      <p>Pune, Maharashtra, India</p>
+      <p>Email: siit@sunbeaminfo.com</p>
+      <p>Phone: +91 82828 29806</p>
+      <p class="copyright">© 2026 Sunbeam Institute. All Rights Reserved.</p>
+    </footer>
+  </body>
+</html>
